@@ -50,7 +50,7 @@ We obsess over **velocity with taste**: systems that are observable, testable, a
 
 | | | |
 |:---:|:---:|:---:|
-| **4+** flagship products & platforms in active development | **8** core technologies across web, mobile & spatial | **1** north star: intelligent systems, premium execution |
+| **2** flagship healthcare platforms in active development | **8** core technologies across web, mobile & spatial | **1** north star: intelligent systems, premium execution |
 
 <br clear="right"/>
 
@@ -122,65 +122,35 @@ Roadmaps, system design, and shipping cadence — from prototype to production w
 
 ---
 
-## `03` &nbsp;— &nbsp;Featured Projects
+## `03` &nbsp;— &nbsp;Flagship Products
 
 <br/>
 
-### 🧠 SiteIQ — AI-Powered Website Intelligence & Analytics
+### 🏥 Clinova — Multi-Tenant Clinic Management Platform
 
-> *Your site, instrumented — insights, scoring, and action in one surface.*
-
-| | |
-|---|---|
-| **What it does** | End-to-end **website intelligence**: behavioral signals, performance health, and AI-assisted interpretation — built for teams who need clarity without drowning in charts. |
-| **Highlights** | Unified analytics narrative · Automated insight summaries · Performance & engagement scoring · Extensible dashboard for growth teams |
-| **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![Firebase](https://img.shields.io/badge/Firebase-0a0a0a?style=flat-square&logo=firebase&logoColor=F97316) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) |
-| **Links** | `Source — available on request` · `Live demo — coming soon` |
-
-<br/>
-
----
-
-### 🎮 Decodle — Cipher Puzzle Game
-
-> *Logic, motion, and progressive difficulty — built for replayability.*
+> *Smart clinic. Simplified healthcare.*
 
 | | |
 |---|---|
-| **What it does** | A **cipher-based puzzle game** with animated states, typed game logic, and responsive play — Next.js + TypeScript from core to UI. |
-| **Highlights** | Cipher engine · Progressive challenge · Polished interaction states |
-| **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F97316) |
-| **Links** | `Source — available on request` · [Play demo](https://metasculptstudios.com/) |
-
-<br/>
-
----
-
-### ✍️ BlogBot — Blogging Automation
-
-> *Publish consistently — automate the pipeline, keep the voice human.*
-
-| | |
-|---|---|
-| **What it does** | **JavaScript-first** tooling to streamline drafting, formatting, and publishing workflows for content-led products. |
-| **Highlights** | Automation hooks · Pluggable content flow · Built for makers who ship weekly |
-| **Built With** | ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F97316) ![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=flat-square&logo=nodedotjs&logoColor=F97316) |
+| **What it does** | A **clinic management and automation platform** that brings patients, appointments, queues, consultations, prescriptions, lab reports and billing into one workspace — with a super-admin console for running the platform. |
+| **Highlights** | Strict per-clinic data isolation (PostgreSQL row-level security) · Token-based queue with a waiting-room TV display · Digital prescriptions and emailed lab PDFs · Multi-branch clinics with role-based access · Full audit log |
+| **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=F97316) ![Firebase](https://img.shields.io/badge/Firebase-0a0a0a?style=flat-square&logo=firebase&logoColor=F97316) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) |
 | **Links** | `Source — available on request` |
 
 <br/>
 
 ---
 
-### 🏠 AR Real Estate Platform — Immersive Property Visualization
+### 🩺 MediAssist AI — Hospital Operations & Patient Communication
 
-> *Walk the space before you walk the property.*
+> *Appointments, scheduling, and WhatsApp patient communication in one SaaS.*
 
 | | |
 |---|---|
-| **What it does** | **AR-powered** property visualization — interactive exploration, spatial UI, and client-ready demos for real estate workflows. |
-| **Highlights** | Real-time walkthroughs · Room-scale interaction · Cross-device targets |
-| **Built With** | ![Unity](https://img.shields.io/badge/Unity-0a0a0a?style=flat-square&logo=unity&logoColor=F97316) ![C#](https://img.shields.io/badge/C%23-0a0a0a?style=flat-square&logo=csharp&logoColor=F97316) ![Flutter](https://img.shields.io/badge/Flutter-0a0a0a?style=flat-square&logo=flutter&logoColor=F97316) |
-| **Links** | `Source — available on request` · `Client preview — on request` |
+| **What it does** | **Hospital operations SaaS** for appointment booking, smart scheduling and patient communication over WhatsApp, with role-based dashboards for super admins, hospital admins and staff. |
+| **Highlights** | Multi-tenant with role-based access · 7-step hospital onboarding wizard · Plans, billing and payments (Razorpay) · WhatsApp workflows via n8n *(in development)* |
+| **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![Supabase](https://img.shields.io/badge/Supabase-0a0a0a?style=flat-square&logo=supabase&logoColor=F97316) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) |
+| **Links** | `Source — available on request` |
 
 <br/>
 
@@ -199,7 +169,8 @@ Roadmaps, system design, and shipping cadence — from prototype to production w
 <br/>
 
 ```
-🔭  SiteIQ          →  Website intelligence layer: scoring, narratives, and operator-ready analytics
+🏥  Clinova         →  Multi-tenant clinic management: queues, prescriptions, labs, billing
+🩺  MediAssist AI   →  Hospital operations SaaS with WhatsApp patient communication
 🏛️  metasculpt-studios  →  Studio site + product marketing surface (design-system aligned)
 ```
 
