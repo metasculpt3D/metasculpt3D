@@ -135,7 +135,7 @@ Roadmaps, system design, and shipping cadence — from prototype to production w
 | **What it does** | End-to-end **website intelligence**: behavioral signals, performance health, and AI-assisted interpretation — built for teams who need clarity without drowning in charts. |
 | **Highlights** | Unified analytics narrative · Automated insight summaries · Performance & engagement scoring · Extensible dashboard for growth teams |
 | **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![Firebase](https://img.shields.io/badge/Firebase-0a0a0a?style=flat-square&logo=firebase&logoColor=F97316) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) |
-| **Links** | [Repository](https://github.com/metasculpt3D/siteiq) · `Live demo — coming soon` |
+| **Links** | `Source — available on request` · `Live demo — coming soon` |
 
 <br/>
 
@@ -150,7 +150,7 @@ Roadmaps, system design, and shipping cadence — from prototype to production w
 | **What it does** | A **cipher-based puzzle game** with animated states, typed game logic, and responsive play — Next.js + TypeScript from core to UI. |
 | **Highlights** | Cipher engine · Progressive challenge · Polished interaction states |
 | **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F97316) |
-| **Links** | [Repository](https://github.com/metasculpt3D/decodle) · [Play demo](https://metasculptstudios.com/) |
+| **Links** | `Source — available on request` · [Play demo](https://metasculptstudios.com/) |
 
 <br/>
 
@@ -165,7 +165,7 @@ Roadmaps, system design, and shipping cadence — from prototype to production w
 | **What it does** | **JavaScript-first** tooling to streamline drafting, formatting, and publishing workflows for content-led products. |
 | **Highlights** | Automation hooks · Pluggable content flow · Built for makers who ship weekly |
 | **Built With** | ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F97316) ![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=flat-square&logo=nodedotjs&logoColor=F97316) |
-| **Links** | [Repository](https://github.com/metasculpt3D/blogbot) |
+| **Links** | `Source — available on request` |
 
 <br/>
 
@@ -180,7 +180,7 @@ Roadmaps, system design, and shipping cadence — from prototype to production w
 | **What it does** | **AR-powered** property visualization — interactive exploration, spatial UI, and client-ready demos for real estate workflows. |
 | **Highlights** | Real-time walkthroughs · Room-scale interaction · Cross-device targets |
 | **Built With** | ![Unity](https://img.shields.io/badge/Unity-0a0a0a?style=flat-square&logo=unity&logoColor=F97316) ![C#](https://img.shields.io/badge/C%23-0a0a0a?style=flat-square&logo=csharp&logoColor=F97316) ![Flutter](https://img.shields.io/badge/Flutter-0a0a0a?style=flat-square&logo=flutter&logoColor=F97316) |
-| **Links** | [Repository](https://github.com/metasculpt3D/ar-real-estate-platform) · `Client preview — on request` |
+| **Links** | `Source — available on request` · `Client preview — on request` |
 
 <br/>
 
@@ -200,7 +200,6 @@ Roadmaps, system design, and shipping cadence — from prototype to production w
 
 ```
 🔭  SiteIQ          →  Website intelligence layer: scoring, narratives, and operator-ready analytics
-✍️  BlogBot        →  JS automation for content pipelines + repeatable publishing workflows
 🏛️  metasculpt-studios  →  Studio site + product marketing surface (design-system aligned)
 ```
 
@@ -214,10 +213,10 @@ Grouped by **how we ship** — dark icons, orange accent discipline.
 
 <br/>
 
-**AI / ML**
+**Languages & Runtime**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs&theme=dark" alt="AI ML stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs&theme=dark" alt="Languages and runtime stack" />
 </p>
 
 **Web**
