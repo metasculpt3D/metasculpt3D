@@ -1,351 +1,181 @@
-<!-- ████████████████████████████████████████████████████████████ -->
-<!--           METASCULPT STUDIOS — GITHUB PROFILE README          -->
-<!-- ████████████████████████████████████████████████████████████ -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0a,25:141414,55:1f0f00,85:F97316,100:0a0a0a&height=360&section=header&text=MetaSculpt%20Studios&fontSize=64&fontColor=F97316&animation=twinkling&fontAlignY=40&stroke=F97316&strokeWidth=1&desc=AI%20Product%20Studio%20%E2%80%94%20Ship%20Intelligent%20SaaS%20at%20Startup%20Velocity&descAlignY=62&descSize=15&descColor=e5e5e5" alt="MetaSculpt Studios — header" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0a,25:141414,55:1f0f00,85:F97316,100:0a0a0a&height=320&section=header&text=MetaSculpt%20Studios&fontSize=60&fontColor=F97316&animation=twinkling&fontAlignY=40&stroke=F97316&strokeWidth=1&desc=AI%20Product%20Studio%20%E2%80%94%20Intelligent%20SaaS%2C%20shipped%20fast&descAlignY=62&descSize=15&descColor=e5e5e5" alt="MetaSculpt Studios" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=1000&color=F97316&center=true&vCenter=true&width=980&lines=We+design+and+ship+AI-native+SaaS+products+that+feel+instant%2C+intelligent%2C+and+inevitable.;From+live+analytics+to+automation+%E2%80%94+systems+that+learn%2C+scale%2C+and+convert.;Premium+UX+%C2%B7+High-performance+web+%C2%B7+Spatial+%26+AR+when+the+product+demands+it." alt="MetaSculpt Studios tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1000&color=F97316&center=true&vCenter=true&width=900&lines=We+design+and+ship+AI-native+SaaS+products.;Healthcare+platforms+%C2%B7+Web+apps+%C2%B7+Automation+%C2%B7+3D+%26+AR." alt="Tagline" />
 </p>
 
 <p align="center">
-  <a href="https://metasculptstudios.com/">
-    <img src="https://img.shields.io/badge/metasculptstudios.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=F97316&label=Website" alt="Website" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/zil-patel-764a0b200/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=F97316" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://www.facebook.com/share/19kWRpx6Nz/?mibextid=wwXIfr">
-    <img src="https://img.shields.io/badge/Facebook-0A0A0A?style=for-the-badge&logo=facebook&logoColor=F97316" alt="Facebook" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/metasculpt.studios/">
-    <img src="https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="mailto:info@metasculptstudios.com">
-    <img src="https://img.shields.io/badge/info%40metasculptstudios.com-0A0A0A?style=for-the-badge&logo=gmail&logoColor=F97316&label=Email" alt="Email" />
-  </a>
+  <a href="https://metasculptstudios.com/"><img src="https://img.shields.io/badge/Website-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=F97316" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/zil-patel-764a0b200/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=F97316" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/metasculpt.studios/"><img src="https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=F97316" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/share/19kWRpx6Nz/?mibextid=wwXIfr"><img src="https://img.shields.io/badge/Facebook-0A0A0A?style=for-the-badge&logo=facebook&logoColor=F97316" alt="Facebook" /></a>
+  <a href="mailto:info@metasculptstudios.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=F97316" alt="Email" /></a>
 </p>
-
-<br/>
 
 ---
 
-## `01` &nbsp;— &nbsp;Who We Are
+## About
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212750678-6a3f4e2c-3e5d-4b2f-b8f4-6cddcbb9b7f3.gif" width="36%" alt="" />
+**MetaSculpt Studios** is an AI product studio. We partner with founders and teams to design, build and ship intelligent SaaS: multi-tenant platforms, automation layers and fast, well-crafted web apps. Where the product calls for it, we also build 3D and AR experiences.
 
-**MetaSculpt Studios** is an **AI product studio** — we partner with founders and teams to **design, build, and ship** intelligent SaaS: live analytics, automation layers, and product surfaces that stay fast under real traffic.
-
-We obsess over **velocity with taste**: systems that are observable, testable, and built to iterate — so your roadmap stays ahead of the market, not behind your backlog.
-
-<p align="center">
-  <sub><b>Studio in numbers</b></sub>
-</p>
-
-| | | |
-|:---:|:---:|:---:|
-| **2** flagship healthcare platforms in active development | **8** core technologies across web, mobile & spatial | **1** north star: intelligent systems, premium execution |
-
-<br clear="right"/>
+Our focus right now is **healthcare software**: clinic and hospital platforms that handle real operations such as appointments, queues, billing and patient communication.
 
 ---
 
-## `02` &nbsp;— &nbsp;What We Build
-
-Six **product pillars** — each one scoped like an offering, not a buzzword.
-
-<br/>
+## What We Build
 
 <table width="100%">
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="25%" valign="top">
 
-### ⚡
-**AI SaaS Platforms**
+**⚡ AI SaaS Platforms**
 
-Multi-tenant surfaces, auth, billing-ready architecture, and AI workflows that ship without sacrificing polish.
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### 📊
-**Live Intelligence Layers**
-
-Real-time analytics, scoring, and recommendation loops — dashboards that explain *why*, not just *what*.
+Multi-tenant products with auth, roles, billing and AI workflows.
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="25%" valign="top">
 
-### 🤖
-**Automation & Agents**
+**🌐 High-Performance Web**
 
-JavaScript/TypeScript pipelines, integrations, and operator-grade tooling that removes repetitive work.
-
-</td>
-</tr>
-<tr><td colspan="3"><br/></td></tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### 🌐
-**High-Performance Web**
-
-Next.js apps with API boundaries, edge-friendly delivery, and UI that feels as fast as it measures.
+Next.js apps with clean API boundaries and fast, polished UI.
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="25%" valign="top">
 
-### 🥽
-**3D · AR · Spatial**
+**🤖 Automation & Integrations**
 
-Unity & Unreal experiences for visualization, walkthroughs, and immersive product demos.
+Workflows and integrations, including WhatsApp, that remove repetitive work.
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="25%" valign="top">
 
-### 🛰️
-**Product Engineering**
+**🥽 3D · AR · Spatial**
 
-Roadmaps, system design, and shipping cadence — from prototype to production with clear ownership.
+Unity and Unreal experiences for visualization and immersive demos.
 
 </td>
 </tr>
 </table>
 
-<br/>
-
 ---
 
-## `03` &nbsp;— &nbsp;Flagship Products
+## Flagship Products
 
-<br/>
-
-### 🏥 Clinova — Multi-Tenant Clinic Management Platform
+### 🏥 Clinova &nbsp;·&nbsp; Multi-tenant clinic management
 
 > *Smart clinic. Simplified healthcare.*
 
-| | |
-|---|---|
-| **What it does** | A **clinic management and automation platform** that brings patients, appointments, queues, consultations, prescriptions, lab reports and billing into one workspace — with a super-admin console for running the platform. |
-| **Highlights** | Strict per-clinic data isolation (PostgreSQL row-level security) · Token-based queue with a waiting-room TV display · Digital prescriptions and emailed lab PDFs · Multi-branch clinics with role-based access · Full audit log |
-| **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=F97316) ![Firebase](https://img.shields.io/badge/Firebase-0a0a0a?style=flat-square&logo=firebase&logoColor=F97316) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) |
-| **Links** | `Source — available on request` |
+One workspace for patients, appointments, queues, consultations, prescriptions, lab reports and billing, plus a super-admin console for running the platform.
+
+- Strict per-clinic data isolation using PostgreSQL row-level security
+- Token-based queue with a waiting-room TV display
+- Digital prescriptions and emailed lab PDFs
+- Multi-branch clinics, role-based access and a full audit log
+
+![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=F97316) ![Firebase](https://img.shields.io/badge/Firebase-0a0a0a?style=flat-square&logo=firebase&logoColor=F97316) ![Tailwind](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) &nbsp; `Private repo · source on request`
 
 <br/>
+
+### 🩺 MediAssist AI &nbsp;·&nbsp; Hospital operations and patient communication
+
+> *Appointments, scheduling and WhatsApp patient communication in one SaaS.*
+
+Hospital operations software with role-based dashboards for super admins, hospital admins and staff.
+
+- Multi-tenant access control and a 7-step hospital onboarding wizard
+- Plans, billing and payments through Razorpay
+- WhatsApp workflows via n8n *(in development)*
+
+![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![Supabase](https://img.shields.io/badge/Supabase-0a0a0a?style=flat-square&logo=supabase&logoColor=F97316) ![Tailwind](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) &nbsp; `Private repo · source on request`
 
 ---
 
-### 🩺 MediAssist AI — Hospital Operations & Patient Communication
+## Public Work
 
-> *Appointments, scheduling, and WhatsApp patient communication in one SaaS.*
-
-| | |
-|---|---|
-| **What it does** | **Hospital operations SaaS** for appointment booking, smart scheduling and patient communication over WhatsApp, with role-based dashboards for super admins, hospital admins and staff. |
-| **Highlights** | Multi-tenant with role-based access · 7-step hospital onboarding wizard · Plans, billing and payments (Razorpay) · WhatsApp workflows via n8n *(in development)* |
-| **Built With** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![Supabase](https://img.shields.io/badge/Supabase-0a0a0a?style=flat-square&logo=supabase&logoColor=F97316) ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) |
-| **Links** | `Source — available on request` |
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/metasculpt3D?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories%20%E2%86%92-0A0A0A?style=for-the-badge&logo=github&logoColor=F97316" alt="View all repositories" />
-  </a>
-</p>
-
-<br/>
+| Project | What it is | Links |
+|:---|:---|:---|
+| **Portfolio** | Single-page freelance site for web design and development, built with plain HTML, CSS and JavaScript. | [Repo](https://github.com/metasculpt3D/portfolio) · [Live](https://zilpatel021.pages.dev/) |
+| **InteriorBundle.Space** | Interior design platform with design themes, product bundles, inspiration and wishlists, built with Next.js and Firebase. | [Repo](https://github.com/oneknotonetech/InteriorBundle.Space) |
 
 ---
 
-## `04` &nbsp;— &nbsp;Currently Building
-
-<br/>
+## Currently Building
 
 ```
-🏥  Clinova         →  Multi-tenant clinic management: queues, prescriptions, labs, billing
-🩺  MediAssist AI   →  Hospital operations SaaS with WhatsApp patient communication
-🏛️  metasculpt-studios  →  Studio site + product marketing surface (design-system aligned)
+🏥  Clinova            →  Clinic management: queues, prescriptions, labs, billing
+🩺  MediAssist AI      →  Hospital operations with WhatsApp patient communication
+🏛️  metasculpt-studios →  Studio website and product marketing
 ```
 
-<br/>
-
 ---
 
-## `05` &nbsp;— &nbsp;Tech Stack
-
-Grouped by **how we ship** — dark icons, orange accent discipline.
-
-<br/>
-
-**Languages & Runtime**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs&theme=dark" alt="Languages and runtime stack" />
-</p>
-
-**Web**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,tailwind,firebase&theme=dark" alt="Web stack" />
-</p>
-
-**Mobile**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Mobile stack" />
-</p>
-
-**3D / AR**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=unity,unreal,cs&theme=dark" alt="3D AR stack" />
-</p>
-
-**DevOps**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vercel&theme=dark" alt="DevOps stack" />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Unity-0A0A0A?style=for-the-badge&logo=unity&logoColor=F97316" alt="Unity" />
-  <img src="https://img.shields.io/badge/Unreal%20Engine-0A0A0A?style=for-the-badge&logo=unrealengine&logoColor=F97316" alt="Unreal Engine" />
-  <img src="https://img.shields.io/badge/C%23-0A0A0A?style=for-the-badge&logo=csharp&logoColor=F97316" alt="C#" />
-  <img src="https://img.shields.io/badge/Next.js-0A0A0A?style=for-the-badge&logo=next.js&logoColor=F97316" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=for-the-badge&logo=typescript&logoColor=F97316" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Firebase-0A0A0A?style=for-the-badge&logo=firebase&logoColor=F97316" alt="Firebase" />
-  <img src="https://img.shields.io/badge/TailwindCSS-0A0A0A?style=for-the-badge&logo=tailwind-css&logoColor=F97316" alt="TailwindCSS" />
-  <img src="https://img.shields.io/badge/Flutter-0A0A0A?style=for-the-badge&logo=flutter&logoColor=F97316" alt="Flutter" />
-  <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=for-the-badge&logo=javascript&logoColor=F97316" alt="JavaScript" />
-</p>
-
-<br/>
-
----
-
-## `06` &nbsp;— &nbsp;Studio Philosophy
-
-<br/>
-
-| Principle | Statement |
-|:---|:---|
-| **01 · Clarity** | Intelligence is only valuable when it is legible — users should *feel* the insight, not decode the UI. |
-| **02 · Velocity** | Speed is a feature — we ship in tight loops with instrumentation, so every release teaches the next one. |
-| **03 · Craft** | Premium is not decoration — it is restraint, performance budgets, and interaction detail that survives scale. |
-
-<br/>
-
----
-
-## `07` &nbsp;— &nbsp;Tech Philosophy
-
-<br/>
-
-> **Intelligence without design is invisible.**  
-> **Design without intelligence is temporary.**
-
-We build at the edge of both — systems smart enough to adapt and polished enough to convert.
-
-```
-Understand the Problem  →  Design the Experience  →  Engineer the System  →  Iterate on Intelligence
-```
-
-**Ship bar**
-
-- **Fast** — performance is not negotiable.
-- **Intelligent** — automation should remove drag, not add mystery.
-- **Alive** — interfaces should respond; static is a bug.
-
-<br/>
-
----
-
-## `08` &nbsp;— &nbsp;Open To
-
-<br/>
+## Tech Stack
 
 | | |
 |:---|:---|
-| **Freelance** | AI / SaaS builds, product accelerators, and high-trust delivery with clear milestones. |
-| **Collaboration** | Studio partnerships — design systems, web platforms, and spatial prototypes. |
+| **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=F97316) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F97316) ![C#](https://img.shields.io/badge/C%23-0a0a0a?style=flat-square&logo=csharp&logoColor=F97316) |
+| **Web** | ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=F97316) ![React](https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=F97316) ![Tailwind](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwind-css&logoColor=F97316) |
+| **Backend & Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=F97316) ![Supabase](https://img.shields.io/badge/Supabase-0a0a0a?style=flat-square&logo=supabase&logoColor=F97316) ![Firebase](https://img.shields.io/badge/Firebase-0a0a0a?style=flat-square&logo=firebase&logoColor=F97316) ![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=flat-square&logo=nodedotjs&logoColor=F97316) |
+| **Automation** | ![n8n](https://img.shields.io/badge/n8n-0a0a0a?style=flat-square&logo=n8n&logoColor=F97316) |
+| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-0a0a0a?style=flat-square&logo=flutter&logoColor=F97316) |
+| **3D / AR** | ![Unity](https://img.shields.io/badge/Unity-0a0a0a?style=flat-square&logo=unity&logoColor=F97316) ![Unreal Engine](https://img.shields.io/badge/Unreal-0a0a0a?style=flat-square&logo=unrealengine&logoColor=F97316) |
+| **Tooling** | ![Docker](https://img.shields.io/badge/Docker-0a0a0a?style=flat-square&logo=docker&logoColor=F97316) ![Git](https://img.shields.io/badge/Git-0a0a0a?style=flat-square&logo=git&logoColor=F97316) ![Vercel](https://img.shields.io/badge/Vercel-0a0a0a?style=flat-square&logo=vercel&logoColor=F97316) |
+
+---
+
+## How We Work
+
+| Principle | What it means |
+|:---|:---|
+| **Clarity** | Intelligence is only useful when people can read it. Interfaces should explain, not overwhelm. |
+| **Velocity** | We ship in tight loops with instrumentation, so every release teaches the next one. |
+| **Craft** | Performance budgets, restraint and interaction detail that holds up at scale. |
+
+---
+
+## Open To
+
+| | |
+|:---|:---|
+| **Freelance** | AI and SaaS builds with clear milestones. |
+| **Collaboration** | Studio partnerships on web platforms, design systems and spatial prototypes. |
 | **Co-founder** | Technical co-founder conversations where product vision meets disciplined execution. |
-| **White-label** | Agency partnerships that need a senior product engineering bench under your brand. |
-
-<br/>
+| **White-label** | Agency partnerships that need a senior product engineering bench. |
 
 ---
 
-## `09` &nbsp;— &nbsp;GitHub Activity
-
-<br/>
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=metasculpt3D&theme=tokyonight&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=F97316&icon_color=F97316&text_color=e6edf3&ring_color=F97316&border_color=1f1f1f" height="175" alt="GitHub stats" />
-  &nbsp;&nbsp;
-  <img src="https://streak-stats.demolab.com?user=metasculpt3D&theme=dark&hide_border=true&background=0a0a0a&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=e6edf3&dates=8b949e&border=1f1f1f" height="175" alt="GitHub streak" />
+  <img src="https://img.shields.io/github/followers/metasculpt3D?style=for-the-badge&logo=github&logoColor=F97316&labelColor=0A0A0A&color=1f1f1f" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/metasculpt3D?style=for-the-badge&logo=github&logoColor=F97316&labelColor=0A0A0A&color=1f1f1f" alt="Stars" />
+  <img src="https://img.shields.io/github/created-at/metasculpt3D?style=for-the-badge&logo=github&logoColor=F97316&labelColor=0A0A0A&color=1f1f1f&label=Member%20since" alt="Member since" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=metasculpt3D&theme=tokyonight&hide_border=true&bg_color=0a0a0a&title_color=F97316&text_color=e6edf3&layout=compact&border_color=1f1f1f" height="140" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=metasculpt3D&theme=tokyonight&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=F97316&icon_color=F97316&text_color=e6edf3&ring_color=F97316&count_private=true" height="170" alt="GitHub stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=metasculpt3D&theme=tokyonight&hide_border=true&bg_color=0a0a0a&title_color=F97316&text_color=e6edf3&layout=compact" height="170" alt="Top languages" />
 </p>
 
-<br/>
+<p align="center">
+  <img src="https://ghchart.rshah.org/F97316/metasculpt3D" alt="Contribution graph" width="90%" />
+</p>
 
 ---
 
-## `10` &nbsp;— &nbsp;Achievements
-
-<br/>
+## Let's Build
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=metasculpt3D&theme=radical&no-frame=true&no-bg=true&margin-w=12&column=7" alt="GitHub trophies" />
-</p>
-
-<br/>
-
----
-
-## `11` &nbsp;— &nbsp;Let's Build
-
-<br/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1400&color=F97316&center=true&vCenter=true&width=820&lines=If+it%E2%80%99s+intelligent%2C+fast%2C+and+meant+to+scale+%E2%80%94+we+should+talk.;Ship+the+SaaS.+Instrument+the+product.+Make+the+UX+feel+inevitable." alt="CTA typing" />
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="mailto:info@metasculptstudios.com?subject=Project%20inquiry%20%E2%80%94%20MetaSculpt%20Studios">
-    <img src="https://img.shields.io/badge/Start%20a%20Project-F97316?style=for-the-badge&logo=rocket&logoColor=0a0a0a&labelColor=0a0a0a" height="42" alt="Start a project" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://metasculptstudios.com/">
-    <img src="https://img.shields.io/badge/View%20Website-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=F97316&labelColor=1a1a1a" height="42" alt="View website" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/zil-patel-764a0b200/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=F97316&labelColor=1a1a1a" height="42" alt="Connect on LinkedIn" />
-  </a>
-</p>
-
-<br/>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:141414&height=100&section=footer&text=MetaSculpt%20Studios%20%C2%A9%202026&fontSize=14&fontColor=F97316&fontAlignY=65" alt="Footer" />
+  <a href="mailto:info@metasculptstudios.com?subject=Project%20inquiry%20%E2%80%94%20MetaSculpt%20Studios"><img src="https://img.shields.io/badge/Start%20a%20Project-F97316?style=for-the-badge&logo=rocket&logoColor=0a0a0a&labelColor=0a0a0a" height="40" alt="Start a project" /></a>
+  &nbsp;
+  <a href="https://metasculptstudios.com/"><img src="https://img.shields.io/badge/View%20Website-0a0a0a?style=for-the-badge&logo=googlechrome&logoColor=F97316&labelColor=1a1a1a" height="40" alt="View website" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/zil-patel-764a0b200/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=F97316&labelColor=1a1a1a" height="40" alt="Connect on LinkedIn" /></a>
 </p>
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=metasculptstudios&label=Profile+Views&icon=5&color=12&pretty=true" alt="Profile views" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:141414&height=90&section=footer&text=MetaSculpt%20Studios%20%C2%A9%202026&fontSize=14&fontColor=F97316&fontAlignY=65" alt="Footer" />
 </p>
